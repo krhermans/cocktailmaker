@@ -1,6 +1,6 @@
 # Cocktail Maker
 
-Een cocktailgids voor iPhone, iPad en computer met 22 recepten uit de eigen huisbar.
+Een cocktailgids voor iPhone, iPad en computer met 26 recepten uit de eigen huisbar.
 
 - Een illustratie, een korte smaaktekst en een leuk weetje bij elke cocktail
 - **Benodigdheden:** ingrediënten (om af te vinken), garnituur en materiaal

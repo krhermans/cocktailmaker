@@ -1,7 +1,7 @@
 {
   "name": "Cocktail Maker",
   "short_name": "Cocktails",
-  "description": "Cocktailgids met 22 recepten: benodigdheden, stappenplan, smaak en weetjes.",
+  "description": "Cocktailgids met 26 recepten: benodigdheden, stappenplan, smaak en weetjes.",
   "lang": "nl",
   "start_url": "./",
   "scope": "./",
